@@ -7,6 +7,7 @@ int add(int a, int b){
 
 
 int main(){
+    add(3, 7);
     
     return 0;
 }
