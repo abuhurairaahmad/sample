@@ -7,7 +7,6 @@ int add(int a, int b){
 
 
 int main(){
-    add(3, 7);
     cout << add(3, 7) << endl;
     
     return 0;
